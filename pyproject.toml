@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "shr"
+name = "SpectralHarmonicRouting"
 dynamic = ["version"]
 description = "Spectral Head Routing (SHR): Mechanistic interpretability, causal signal flow, and acoustic causal flow graphs for Vision and Audio Transformers."
 readme = "README.md"

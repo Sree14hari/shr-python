@@ -5,13 +5,13 @@ Mechanistic interpretability, causal signal flow, and Acoustic Causal Flow Graph
 ## Installation
 
 ```bash
-pip install shr
+pip install SpectralHarmonicRouting
 ```
 
 For development (testing, linting, type-checking, and building):
 
 ```bash
-pip install "shr[dev]"
+pip install "SpectralHarmonicRouting[dev]"
 ```
 
 ## Key Features
