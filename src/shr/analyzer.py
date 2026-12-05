@@ -1,7 +1,7 @@
 """Architecture-agnostic Spectral Harmonic Routing (SHR) analyzer."""
 
 from collections import Counter
-from typing import Callable, Dict, Iterable, List, Optional, Sequence, Tuple, Union
+from typing import Dict, Iterable, List, Optional, Sequence, Tuple, Union
 
 import numpy as np
 import torch

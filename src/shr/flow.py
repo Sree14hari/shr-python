@@ -1,12 +1,11 @@
 """Signal flow analysis and directed ACFG visualization for SHR."""
 
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Sequence
+from typing import Any, Dict, List, Optional
 
 import matplotlib.pyplot as plt
 import numpy as np
 import torch
-import torch.nn as nn
 import torch.nn.functional as F
 
 from .analyzer import UniversalSHRAnalyzer
