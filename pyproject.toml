@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "SpectralHarmonicRouting"
 dynamic = ["version"]
-description = "Spectral Head Routing (SHR): Mechanistic interpretability, causal signal flow, and acoustic causal flow graphs for Vision and Audio Transformers."
+description = "Spectral Harmonic Routing (SHR): Biomarker-conditioned and fusion-aware mechanistic interpretability, causal signal flow, and acoustic causal flow graphs for Vision and Audio Transformers."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"

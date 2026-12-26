@@ -314,7 +314,7 @@ class UniversalSHRAnalyzer:
                 mask = labels == int(target_class)
                 if not mask.any():
                     continue
-                images = images[mask]
+                images = images[mask.to(images.device)]
                 labels = labels[mask]
 
             self.model.zero_grad()
@@ -429,7 +429,7 @@ class UniversalSHRAnalyzer:
                 mask = labels == int(target_class)
                 if not mask.any():
                     continue
-                images, labels = images[mask], labels[mask]
+                images, labels = images[mask.to(images.device)], labels[mask]
 
             self.model.zero_grad()
             acts: Dict[int, torch.Tensor] = {}
@@ -540,7 +540,7 @@ class UniversalSHRAnalyzer:
                 mask = labels == int(target_class)
                 if not mask.any():
                     continue
-                images, labels = images[mask], labels[mask]
+                images, labels = images[mask.to(images.device)], labels[mask]
 
             self.model.zero_grad()
             a_acts, a_grads = {}, {}
