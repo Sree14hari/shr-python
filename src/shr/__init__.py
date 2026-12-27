@@ -1,6 +1,6 @@
 """Spectral Harmonic Routing (SHR) mechanistic interpretability package."""
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 from .ablation import (
     LayerAblator,
